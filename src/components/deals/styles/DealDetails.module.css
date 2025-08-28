@@ -1,0 +1,197 @@
+/* page background */
+.page {
+    background: #f3f4f6;
+    min-height: 100vh;
+    padding: 2rem 1rem;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+
+  }
+  
+  /* reset page to flex so card aligns to left */
+  .page {
+    background: #f3f4f6;
+    min-height: 100vh;
+    padding: 2rem 2.5rem;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+    display: flex;
+    justify-content: flex-start; /* left align white card */
+  }
+  
+  /* white card wrapper */
+  .card {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    width: 100%;
+    max-width: 1120px; /* wider like reference */
+  }
+  
+  /* ---------- top row ---------- */
+  .top {
+    display: flex;
+    align-items: flex-start;
+    gap: 1.25rem;
+  }
+  
+  .backBtn {
+    background: none;
+    border: none;
+    font-size: 1.25rem;
+    color: #6b7280;
+    cursor: pointer;
+  }
+  
+  .titleBlock {
+    flex: 1;
+  }
+  
+  .name {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin: 0 0 .25rem 0;
+  }
+  
+  .meta {
+    font-size: .85rem;
+    color: #6b7280;
+    margin: .1rem 0;
+  }
+  
+  /* search box */
+  .searchWrapper {
+    position: relative;
+    width: 460px; /* wider search box like reference */
+  }
+  
+  .search {
+    width: 100%;
+    padding: .45rem .75rem .45rem 2rem;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: .85rem;
+  }
+  
+  .searchIcon {
+    position: absolute;
+    top: 50%;
+    left: 8px;
+    transform: translateY(-50%);
+    color: #9ca3af;
+    font-size: .85rem;
+  }
+  
+  /* ---------- action buttons ---------- */
+  .actions {
+    display: flex;
+    gap: .55rem;
+  }
+  
+  .actions button {
+    display: flex;
+    align-items: center;
+    gap: .3rem;
+    background: #f3f4f6;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    padding: .4rem .7rem;
+    font-size: .8rem;
+    color: #1f2937;
+    cursor: pointer;
+  }
+  
+  /* ---------- tabs ---------- */
+  .tabs {
+    display: flex;
+    gap: 1.5rem;
+    border-bottom: 1px solid #e5e7eb;
+    font-size: .85rem;
+    color: #6b7280;
+  }
+  
+  .tab {
+    padding-bottom: .55rem;
+    cursor: pointer;
+  }
+  
+  .active {
+    color: #4f46e5;
+    border-bottom: 2px solid #4f46e5;
+  }
+  
+  /* ---------- columns ---------- */
+  .columns {
+    display: flex;
+    gap: 2rem;
+  }
+  
+  .left   { flex: 2; }
+  .right  { flex: 1; display: flex; flex-direction: column; gap: 1.25rem; }
+  
+  /* ---------- left-column sections ---------- */
+  .section,
+  .about {
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 1rem;
+    background: #fff;
+  }
+  
+  .heading { font-weight: 600; margin: 0 0 .75rem; }
+  
+  .activityCard {
+    background: #f9fafb;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    padding: .75rem;
+    font-size: .85rem;
+  }
+  
+  .activityDate {
+    display: block;
+    font-size: .8rem;
+    color: #6b7280;
+    margin-top: .25rem;
+  }
+  
+  .created {
+    font-size: .8rem;
+    color: #6b7280;
+  }
+  
+  /* About section */
+  .aboutHead {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 600;
+    margin-bottom: .85rem;
+  }
+  
+  .edit { color: #6b7280; font-size: .9rem; cursor: pointer; }
+  
+  /* ---------- right-column boxes ---------- */
+  .sidebarBox {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 1rem;
+    font-size: .85rem;
+  }
+  
+  .attachHead {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .plus {
+    color: #4f46e5;
+    font-size: .9rem;
+    cursor: pointer;
+  }

@@ -1,0 +1,65 @@
+/* ...........createlead ...........*/
+.create-lead-modal .modal-dialog {
+  margin: 0;
+  margin-left: auto;
+  height: 100vh;
+  max-width: 400px;
+  width: 100vw;
+}
+
+.create-lead-modal .modal-content {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  border-radius: 0;
+  box-shadow: -4px 0 12px rgba(0, 0, 0, 0.1);
+}
+
+.create-lead-modal .modal-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1.5rem;
+}
+
+.create-lead-modal .modal-footer {
+  padding: 1rem 1.5rem;
+  border-top: 1px solid #dee2e6;
+}
+
+/* ...........editpage......... */
+.edit-lead-right-modal {
+  position: fixed;
+  right: 0;
+  top: 0;
+  margin: 0;
+  height: 100vh;
+  max-width: 500px;
+  width: 100%;
+  transform: none !important;
+}
+
+.edit-lead-right-modal .modal-content {
+  height: 100vh;
+  border-radius: 0;
+  border-left: 1px solid #dee2e6;
+  box-shadow: -2px 0 10px rgba(0, 0, 0, 0.1);
+  overflow-y: auto;
+}
+
+/* Prevent default Bootstrap vertical centering */
+.custom-modal .modal-dialog {
+  margin: 0 !important;
+  top: 0;
+}
+/* ........viewpage............ */
+.lead-box {
+  height: 100%;
+  padding: 0 8px;
+}
+
+.large-box {
+  padding: 0 16px;
+}
+.costom-icon{
+   color:rgb(84, 69, 206); 
+}

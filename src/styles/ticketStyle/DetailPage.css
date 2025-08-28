@@ -1,0 +1,6 @@
+.nav-underline .nav-link.active {
+  border-bottom: 5px solid rgb(84, 69, 206);
+  color: rgb(84, 69, 206); 
+  font-weight:bolder; 
+  border-radius: 3px;
+}

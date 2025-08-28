@@ -1,0 +1,5 @@
+{
+    "github-enterprise.uri": "https://git.upcode.in/",
+    "github.copilot.nextEditSuggestions.enabled": true,
+    "CodeGPT.apiKey": "Anthropic"
+}

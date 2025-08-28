@@ -1,0 +1,25 @@
+.currentPage {
+  background-color: #4338ca;
+  color: white;
+}
+.text {
+  font-size: 0.8rem;
+}
+.button {
+  color: #4338ca;
+}
+.button:hover {
+  color: #4338ca;
+}
+.buttonNoOutline:disabled,
+.buttonNoOutline[disabled] {
+  outline: none !important;
+  box-shadow: none !important;
+  border: none !important;
+  background-color: transparent !important;
+}
+.readOnlyButton {
+  pointer-events: none;
+  opacity: 1;
+  border: none;
+}
